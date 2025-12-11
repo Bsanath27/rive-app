@@ -1,0 +1,11 @@
+# Docker ignore
+node_modules
+.next
+.git
+.vscode
+dist
+build
+npm-debug.log
+yarn-error.log
+.env.local
+.env

@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+celery
+redis
+sqlalchemy
+psycopg2-binary
+pypdf
+docker
+python-multipart
+requests
+pydantic-settings
+flashtext

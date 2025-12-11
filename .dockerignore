@@ -1,0 +1,25 @@
+# Docker ignore
+**/node_modules
+**/__pycache__
+**/.git
+**/.next
+**/.vscode
+**/dist
+**/build
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.DS_Store
