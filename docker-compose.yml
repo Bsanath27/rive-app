@@ -48,8 +48,8 @@ services:
     image: postgres:15-alpine
     container_name: rive_db
     environment:
-      - POSTGRES_USER=rive_admin
-      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD}
+      - POSTGRES_USER=rive
+      - POSTGRES_PASSWORD=rive_secret
       - POSTGRES_DB=rive_db
     ports:
       - "5432:5432"
